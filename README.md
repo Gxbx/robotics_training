@@ -44,7 +44,7 @@ Incluye presentaciones, ejemplos prácticos en Arduino, diagramas de conexión, 
 - Arduino UNO, Mega o equivalente.
 - Cable USB de conexión.
 - Componentes básicos: resistencias, LEDs, botones, potenciómetro, buzzer, fotocelda, sensores DHT11 y KY-037, pantalla LCD I2C.
-- Arduino IDE instalado (ver [`recursos_generales/instalacion_arduino_ide.md`](recursos_generales/instalacion_arduino_ide.md)).
+- Arduino IDE instalado (ver [`recursos_generales/instalacion_arduino_ide.md`](recursos_generales/INSTALL.md)).
 
 ---
 
@@ -52,5 +52,4 @@ Incluye presentaciones, ejemplos prácticos en Arduino, diagramas de conexión, 
 
 1. **Descargar**
    ```bash
-   git clone https://github.com/usuario/robotica-iot-formacion.git
-   cd robotica-iot-formacion
+   Ir a al botón verder Code y posteriormente click en Donwload ZIP
