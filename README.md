@@ -28,7 +28,7 @@ Incluye presentaciones, ejemplos prácticos en Arduino, diagramas de conexión, 
   - Robot con seguimiento de luz.
 - Carpeta: [`clase03_proyectos_intermedios/`](clase03_proyectos_intermedios/)
 
-### 🚀 Clase 4 - sensores y visualización
+### 🧑‍💻 Clase 4 - sensores y visualización
 - Lectura de puertos analógicos.
 - Control de intensidad con potenciómetro o fotocelda.
 - **Proyectos:**
