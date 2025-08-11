@@ -37,6 +37,20 @@ Incluye presentaciones, ejemplos prácticos en Arduino, diagramas de conexión, 
   - Prompts obtención de código arduino
 - Carpeta: [`clase04_sensores_visualizacion/`](clase04_sensores_visualizacion/)
 
+### Recursos adiconales:
+  - **Códigos avanzados (ver [`recursos_adicionales/code`](recursos_adicionales/code))**
+    - Funcionamiento de un servomotor
+    - Servomotor + Joystick
+    - Sensor de sonido
+    - Transitor
+    - Dispositivo Infrarrojo
+    - Tarjeta ESP32
+    - API ESP32
+    - ESP 32 Bluetooth
+    - Rasperry PI
+    - MQTT
+    - Interrupciones por código  
+
 ---
 
 ## 🛠 Requisitos
@@ -44,7 +58,7 @@ Incluye presentaciones, ejemplos prácticos en Arduino, diagramas de conexión, 
 - Arduino UNO, Mega o equivalente.
 - Cable USB de conexión.
 - Componentes básicos: resistencias, LEDs, botones, potenciómetro, buzzer, fotocelda, sensores DHT11 y KY-037, pantalla LCD I2C.
-- Arduino IDE instalado (ver [`recursos_generales/instalacion_arduino_ide.md`](recursos_generales/INSTALL.md)).
+- Arduino IDE instalado (ver [`recursos_adicionales/instalacion_arduino_ide.md`](recursos_adicionales/INSTALL.md)).
 
 ---
 
